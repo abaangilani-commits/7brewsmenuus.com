@@ -703,6 +703,12 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>https://7brewsmenuus.com/christmas-menu</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://7brewsmenuus.com/secret-menu</loc>
     <lastmod>2026-10-27</lastmod>
     <priority>0.8</priority>
