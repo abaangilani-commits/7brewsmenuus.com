@@ -1417,9 +1417,9 @@ const MENU_DATA = {
       "imageCaption": "Official category photo; exact custom drink is not pictured.",
       "imageSource": "https://7brew.com/menu",
       "pricing": {
-        "small": 3.95,
-        "medium": 4.5,
-        "large": 5.25
+        "small": 4.25,
+        "medium": 4.95,
+        "large": 5.75
       },
       "calories": {
         "small": 110,
@@ -3149,7 +3149,7 @@ const MENU_DATA = {
     },
     {
       "q": "What can I get at 7 Brew for $5?",
-      "a": "Plenty. Any small or medium 7 Fizz or lemonade, a small classic latte at $3.95, a small chai or tea at $3.95, any small classic coffee at $4.25, and even a small Blondie at $4.50."
+      "a": "Plenty. Any small or medium 7 Fizz or lemonade, a small classic latte at $4.25, a small chai or tea at $3.95, any small classic coffee at $4.25, and even a small Blondie at $4.50."
     },
     {
       "q": "What is the cheapest drink at 7 Brew?",
