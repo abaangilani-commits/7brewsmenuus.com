@@ -19,12 +19,6 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://7brewsmenuus.com/7-fizz-soda</loc>
-    <lastmod>2026-10-28</lastmod>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://7brewsmenuus.com/about</loc>
     <lastmod>2026-09-09</lastmod>
     <priority>0.5</priority>
@@ -205,12 +199,6 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://7brewsmenuus.com/frankenchai-matcha-latte</loc>
-    <lastmod>2026-10-27</lastmod>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://7brewsmenuus.com/frosted-cookie-breve</loc>
     <lastmod>2026-10-28</lastmod>
     <priority>0.7</priority>
@@ -265,12 +253,6 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://7brewsmenuus.com/how-to-order-rewards</loc>
-    <lastmod>2026-10-29</lastmod>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://7brewsmenuus.com/jackpot-day</loc>
     <lastmod>2026-10-29</lastmod>
     <priority>0.7</priority>
@@ -285,12 +267,6 @@
   <url>
     <loc>https://7brewsmenuus.com/kids-menu</loc>
     <lastmod>2026-10-29</lastmod>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://7brewsmenuus.com/lemonade</loc>
-    <lastmod>2026-10-28</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
