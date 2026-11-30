@@ -37,6 +37,12 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://7brewsmenuus.com/americano</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://7brewsmenuus.com/app-rewards</loc>
     <lastmod>2026-10-29</lastmod>
     <priority>0.7</priority>
@@ -118,6 +124,12 @@
     <loc>https://7brewsmenuus.com/canned-drinks-walmart</loc>
     <lastmod>2026-10-29</lastmod>
     <priority>0.9</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://7brewsmenuus.com/cappuccino</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
