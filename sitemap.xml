@@ -61,12 +61,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://7brewsmenuus.com/black-tea</loc>
-    <lastmod>2026-10-28</lastmod>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://7brewsmenuus.com/blondie</loc>
     <lastmod>2026-10-28</lastmod>
     <priority>0.7</priority>
@@ -163,12 +157,6 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://7brewsmenuus.com/cinnamon-spice-tea</loc>
-    <lastmod>2026-10-28</lastmod>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://7brewsmenuus.com/cloud-9-matcha-latte</loc>
     <lastmod>2026-10-28</lastmod>
     <priority>0.7</priority>
@@ -221,18 +209,6 @@
     <lastmod>2026-10-27</lastmod>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://7brewsmenuus.com/decaf-tea</loc>
-    <lastmod>2026-10-28</lastmod>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://7brewsmenuus.com/earl-grey-tea</loc>
-    <lastmod>2026-10-28</lastmod>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://7brewsmenuus.com/energy-drinks</loc>
@@ -650,12 +626,6 @@
   </url>
   <url>
     <loc>https://7brewsmenuus.com/ocean-breeze-7-energy</loc>
-    <lastmod>2026-10-28</lastmod>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://7brewsmenuus.com/paris-tea</loc>
     <lastmod>2026-10-28</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>

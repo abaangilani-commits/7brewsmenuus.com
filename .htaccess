@@ -11,6 +11,12 @@ RewriteRule ^(.*)$ https://7brewsmenuus.com/$1 [R=301,L]
 # /calculator merged into /nutrition-calories (2026-10-12): the tool now lives
 # on the page that ranks for the calculator queries.
 RewriteRule ^calculator(\.html)?$ /nutrition-calories [R=301,L]
+# --- Recovery Batch 9 merges (2026-11-30): thin singles folded into parent guides ---
+RewriteRule ^black-tea(\.html)?$ /teas-chai [R=301,L]
+RewriteRule ^cinnamon-spice-tea(\.html)?$ /teas-chai [R=301,L]
+RewriteRule ^decaf-tea(\.html)?$ /teas-chai [R=301,L]
+RewriteRule ^earl-grey-tea(\.html)?$ /teas-chai [R=301,L]
+RewriteRule ^paris-tea(\.html)?$ /teas-chai [R=301,L]
 RewriteRule ^7-brew-columbus-oh(\.html)?$ /locations/oh/columbus [R=301,L]
 RewriteRule ^7-brew-dallas-tx(\.html)?$ /locations/tx/dallas [R=301,L]
 RewriteRule ^7-brew-houston-tx(\.html)?$ /locations/tx/houston [R=301,L]
