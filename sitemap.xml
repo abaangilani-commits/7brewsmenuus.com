@@ -67,12 +67,6 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://7brewsmenuus.com/blondie-cold-brew</loc>
-    <lastmod>2026-10-28</lastmod>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://7brewsmenuus.com/blood-orange-7-fizz-soda</loc>
     <lastmod>2026-10-28</lastmod>
     <priority>0.7</priority>
@@ -98,12 +92,6 @@
   </url>
   <url>
     <loc>https://7brewsmenuus.com/brunette</loc>
-    <lastmod>2026-10-28</lastmod>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://7brewsmenuus.com/brunette-cold-brew</loc>
     <lastmod>2026-10-28</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
@@ -758,12 +746,6 @@
   </url>
   <url>
     <loc>https://7brewsmenuus.com/white-chocolate-mocha</loc>
-    <lastmod>2026-10-28</lastmod>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://7brewsmenuus.com/white-mac-cold-brew</loc>
     <lastmod>2026-10-28</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
