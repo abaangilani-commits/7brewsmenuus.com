@@ -3198,6 +3198,10 @@ const MENU_DATA = {
     {
       "q": "Are 7 Brew prices the same at every location?",
       "a": "No. Each stand sets its own board, so prices move a little by city and state. Treat the prices here as close national estimates. Your stand's board is the final word."
+    },
+    {
+      "q": "What time does 7 Brew open?",
+      "a": "Most stands open at 5:30 AM. They close at 10 PM Sunday to Thursday and 11 PM Friday and Saturday. Hours can vary by stand, so check your local stand's hours on our hours page before you drive."
     }
   ]
 };
